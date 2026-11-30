@@ -1,18 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Mussadiq and Unmber//Walima Invitation//EN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
+PRODID:-//Invitation Editor//Walima//EN
 BEGIN:VEVENT
-UID:walima-20261227-mu@mussadiq-unmber-walima.mussadiqali958.chatgpt.site
-DTSTAMP:20261120T000000Z
-DTSTART:20261227T070000Z
-SUMMARY:Mussadiq & Unmber — Walima reception
-LOCATION:Green Leaf Castle (Basement)\, Lahore–Kasur Road\,
- Lahore
-DESCRIPTION:Walima reception at 12:00 PM Pakistan time.\nGuest contact:
-  Muhammad Younas — 03004885365. Guest contact: Abdullah Younas —
-  03334975462.
+UID:https%3A%2F%2Fmussadiqali958-ux.github.io%2Fmy%2F-walima
+DTSTAMP:20261130T101144Z
+DTSTART:20261227T073000Z
+SUMMARY:Mussadiq & Unmber — Walima
+LOCATION:Green Leaf Castle (Basement)\, Lahore–Kasur Road\, Lahore
 URL:https://maps.app.goo.gl/Ku9ijUdNpsTYP9UN9
 END:VEVENT
 END:VCALENDAR

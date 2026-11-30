@@ -10,7 +10,7 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const foilPanels = [...document.querySelectorAll('.tile')];
   const guestURL = new URL(location.pathname, location.origin).href;
-  const startTime = Date.parse('2026-12-27T12:00:00+05:00');
+  const startTime = Date.parse('2026-12-27T12:30:00+05:00');
   let stage = 'closed';
   let clock = 0;
   let audioContext;
@@ -245,7 +245,7 @@
   });
   mapButton.hidden=false;
 
-  const options=$('#share-options'), shareText='Please join us for the Walima of Mussadiq and Unmber on Sunday, 27 December 2026 at 12:00 PM at Green Leaf Castle (Basement), Lahore.';
+  const options=$('#share-options'), shareText='Please join us for the Walima of Mussadiq and Unmber on Sunday, 27 December 2026 at 12:30 PM at Green Leaf Castle (Basement), Lahore.';
   options.querySelector('input').value=guestURL;
   $('#whatsapp').href='https://wa.me/?text='+encodeURIComponent(shareText+'\n'+guestURL);
   $('#share').addEventListener('click',async()=>{
